@@ -1,0 +1,1 @@
+Den här är ytligare ett exempel på en uppgiften som åskådliggör de egenskaper som jag redan pratat om i de andra exemplna. Möjligtvis att man kan lägga till att jag gillar att uppträda (men det kanske framgår i och med att jag gillar att hålla tal).
