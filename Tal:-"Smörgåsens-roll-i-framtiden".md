@@ -1,0 +1,1 @@
+Jag valde det här talet för att jag hade väldigt kul när jag jobbade med och för att samtidigt som det är ett komiskt tal så täckte det alla de delar det skulle. Det åskådliggör min förmåga att förbereda och prata inför en grupp samt min fantasi och förmåga att underhålla andra. Talet var också väldigt uppskattat av alla som hörde det.
