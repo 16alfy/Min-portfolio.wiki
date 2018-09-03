@@ -1,0 +1,1 @@
+Jag valde det här projektet för att jag tycker det visar på min förmåga att leda ett projekt/en grupp (var projektledare) samt att utförligt dokumentera arbetet/arbetsprocessen samt att reflektera över det efteråt.
