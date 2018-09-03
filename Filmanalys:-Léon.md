@@ -1,0 +1,1 @@
+Jag valde denna uppgift för att den är ett bra exempel på min analytiska förmåga och min tendens att ofta överanalysera saker vilket kan leda till ganska roliga kopplingar och samtidigt visar på min vilja att verkligen vilja förstå och lära mig om det jag håller på med (särskilt om det är något jag tycker är kul).
